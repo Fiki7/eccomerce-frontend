@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 240">
+  <!-- Background decorative -->
+  <circle cx="150" cy="110" r="80" fill="#EEF2FF"/>
+  <!-- 404 text -->
+  <text x="150" y="90" font-family="Arial" font-weight="900" font-size="56" fill="#4F46E5" text-anchor="middle" opacity="0.15">404</text>
+  <!-- Search icon with X -->
+  <circle cx="140" cy="105" r="38" fill="none" stroke="#4F46E5" stroke-width="6" opacity="0.5"/>
+  <line x1="167" y1="132" x2="185" y2="150" stroke="#4F46E5" stroke-width="7" stroke-linecap="round" opacity="0.5"/>
+  <line x1="127" y1="92" x2="153" y2="118" stroke="#EF4444" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+  <line x1="153" y1="92" x2="127" y2="118" stroke="#EF4444" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+  <!-- Text -->
+  <text x="150" y="175" font-family="Arial" font-weight="700" font-size="15" fill="#1E293B" text-anchor="middle">Halaman Tidak Ditemukan</text>
+  <text x="150" y="196" font-family="Arial" font-size="12" fill="#64748B" text-anchor="middle">URL yang Anda akses tidak tersedia</text>
+</svg>
